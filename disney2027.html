@@ -130,8 +130,6 @@ button{cursor:pointer;border:none;background:none;font-family:inherit}
 .tl-phase-label::before{content:'';position:absolute;left:0;top:50%;width:20px;height:1px;background:var(--gold);transform:translateY(-50%)}
 .tl-day{position:relative;margin-bottom:12px}
 .tl-day::before{content:'';position:absolute;left:-27px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--card-bg);border:2px solid var(--teal);z-index:1;transition:background 0.2s,border-color 0.2s}
-.tl-day.featured::before{width:14px;height:14px;left:-29px;top:18px;background:var(--gold2);border-color:var(--gold)}
-.tl-day.featured details.tl-item{border:1px solid var(--gold2);background:linear-gradient(135deg,rgba(212,168,67,0.10),var(--card-bg) 60%);box-shadow:0 0 0 1px rgba(212,168,67,0.25)}
 .tl-badge.miami{background:rgba(255,120,150,0.15);color:#ff8fb1}
 .tl-day:has(details[open])::before{background:var(--teal);border-color:var(--teal2)}
 details.tl-item{background:var(--card-bg);border:1px solid var(--card-border);border-radius:var(--radius-sm);overflow:hidden;transition:box-shadow 0.2s}
@@ -567,13 +565,13 @@ details[open] .tl-chevron{transform:rotate(180deg)}
         </details>
       </div>
 
-      <div class="tl-day featured">
-        <details class="tl-item" open>
+      <div class="tl-day">
+        <details class="tl-item">
           <summary>
             <span class="tl-date">31/01 → 01/02</span>
             <span class="tl-icon">🌴</span>
             <span class="tl-dest">Miami · Chegada, Hotel e Hop-On Hop-Off</span>
-            <span class="tl-badge miami">Destaque</span>
+            <span class="tl-badge miami">Miami</span>
             <svg class="tl-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
           </summary>
           <div class="tl-body">
