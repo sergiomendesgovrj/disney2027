@@ -164,8 +164,8 @@ details.dd .in{padding:10px 4px;font-size:14px}
 <div class="bar" id="bar"></div><div class="leg" id="leg"></div>
 <div class="card" id="blist"></div>
 <details class="dd oldq"><summary>🗂️ Cotações anteriores</summary><div class="in"><p style="font-size:12.5px;color:var(--fg2);margin:0 0 6px">Valores antigos de cotações, que não valem mais. Guardados só para consulta.</p><div class="card" id="oldq"></div></div></details>
-<details class="dd"><summary>🍹 Pacote de bebidas: valor do carrinho</summary><div class="in">
-<p>Deluxe Beverage Package para 2 adultos (Sergio e Roberta), com 35% de desconto pré-cruzeiro.</p>
+<details class="dd"><summary>🍹 Pacote de bebidas: valor pago</summary><div class="in">
+<p>Deluxe Beverage Package para 2 adultos (Sergio e Roberta), com 35% de desconto pré-cruzeiro. Pago no cartão LATAM Mastercard.</p>
 <table class="tb"><tr><td>Subtotal</td><td>R$ 5.450,80</td></tr><tr><td>Desconto</td><td>− R$ 1.907,76</td></tr><tr><td>Gratificações</td><td>R$ 637,68</td></tr><tr><td><b>Total</b></td><td><b>R$ 4.180,72</b></td></tr></table>
 <p>Vale para as 4 noites. Antes de embarcar dá para cancelar sem multa e comprar de novo se o preço cair.</p></div></details>
 </section>
@@ -522,7 +522,7 @@ var BUD=[
 ["✈️","Passagens aéreas nacionais","","R$ 3.071,37",3071.37,"ok",[["LATAM BSB → GIG, Sáb 30/01, R$ 199,80","Sergio, Bia e Duda · mais 35.823 milhas"],["LATAM BSB → GIG, Sáb 30/01, R$ 339,91","Roberta, Rebeca e Joel · mais 32.241 milhas"],["LATAM GIG → BSB, Qui 18/02, R$ 1.088,43","Reserva QWZGAP · Roberta, Rebeca e Joel"],["GOL GIG → BSB, Dom 21/02, R$ 989,62","Bia e Duda · 3x no Amex"],["LATAM SDU → BSB, Seg 22/02, R$ 453,61","Roberta"]]],
 ["🚢","Cruzeiro Royal Caribbean, 4 noites","","R$ 10.965,92",10965.92,"ok",[["Cabine 2946395","R$ 4.425,64"],["Cabine 2946347","R$ 6.540,28"]]],
 ["🏀","Jogo da NBA, 6 ingressos","","R$ 3.888,87",3888.87,"ok",[["Magic × Heat, Sex 12/02","Kia Center · US$ 682,08"]]],
-["🍹","Pacote de bebidas Deluxe (Sergio e Roberta)","No carrinho · 35% de desconto pré-cruzeiro, com gratificações","R$ 4.180,72",4180.72,"buy"],
+["🍹","Pacote de bebidas Deluxe (Sergio e Roberta)","Pago no cartão LATAM Mastercard · 35% de desconto pré-cruzeiro, com gratificações","R$ 4.180,72",4180.72,"ok"],
 ["⚡","Lightning Lane Disney (4 parques)","Multi Pass + atrações principais · estimativa, fora da agência","R$ 6.920 est.",6920,"buy"],
 ["🅿️","Estacionamento Disney, 4 dias (07, 09, 10 e 11/02)","US$ 35 por dia, uma taxa que vale para os 4 parques · estimativa","~R$ 798 est.",798,"buy"],
 ["🅿️","Estacionamento SeaWorld (08/02)","Cerca de US$ 37 · estimativa","~R$ 211 est.",211,"buy"],
@@ -547,7 +547,6 @@ var CHK=[
 ["Cancelar a reserva do Baymont e a pré-reserva do Chic Downtown (Booking)","O Baymont estava confirmado. Conferir a política de cancelamento."],
 ["Combinar com a VTurismo: carro, devolução e trem","Endereço da locadora perto do porto, horário de retirada e devolução do Tahoe em Orlando (MCO) em 16/02, antes do trem das 20h55."],
 ["Comprar o estacionamento do jogo da NBA (Sex 12/02)","Pré-pago na GEICO Garage (400 West South Street), cerca de US$ 25 antes das taxas, pelo Ticketmaster ou na bilheteria do Kia Center. Dá para comprar até as 17h do dia anterior."],
-["Finalizar a compra do pacote de bebidas (Sergio e Roberta)","Já está no carrinho do Cruise Planner: R$ 4.180,72 com 35% de desconto pré-cruzeiro, para 2 adultos. Reserva 2946395."],
 
 
 
@@ -687,7 +686,7 @@ function renderBud(){
    +"<div style=\"background:linear-gradient(135deg,#12263f,#0e7c86)\"><small>Pela agência (VTurismo)</small><b>"+brl(sum.ag)+"</b><span>Cartão. Tabela R$ 66.291,56, desconto R$ 1.291,56</span></div>"
    +"<div style=\"background:linear-gradient(135deg,#1f8f5f,#0e7c86)\"><small>Fora da agência</small><b>"+brl(sum.ok)+"</b><span>Voos, navio, NBA e outros</span></div>"
    +"<div class=\"tg\">🛒 A pagar · estimado</div>"
-   +"<div class=\"big or\"><small>A pagar</small><b>"+brl(sum.buy)+"</b><span>Bebidas, Lightning Lane, estacionamentos, alimentação, seguro</span></div>";
+   +"<div class=\"big or\"><small>A pagar</small><b>"+brl(sum.buy)+"</b><span>Lightning Lane, estacionamentos, alimentação, seguro</span></div>";
   $("#tot").innerHTML=T;
   $("#bar").innerHTML=G.map(function(g){return "<i style=\"width:"+sum[g[0]]/tot*100+"%;background:"+g[2]+"\"></i>"}).join("");
   $("#leg").innerHTML=G.map(function(g){return "<span><i style=\"background:"+g[2]+"\"></i>"+g[1].slice(2)+"</span>"}).join("");
