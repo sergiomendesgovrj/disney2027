@@ -536,7 +536,8 @@ var OLDQ=[["🏨", "Baymont Orlando, 11 noites", "05 a 16/02 · café incluso. A
 
 var DICAS=[
 ["🧭","Pra Onde Agora","Guia de viagens · VTurismo","Site de guia de viagens indicado pela VTurismo, com dicas para o planejamento.","https://share.google/2IvZkNW0EcjAUeZy","Abrir o site","Não consegui abrir este link para conferir o conteúdo. Abra no celular e me diga o que achar útil, que eu coloco aqui no roteiro."],
-["🍣","Kijuna","Restaurante · japonês buffet","Restaurante japonês em estilo buffet, indicado para as refeições em Orlando.","https://share.google/P5TxHDKw2lXJS4MPt","Abrir o link do restaurante","Não consegui abrir este link. O nome pode ser o Kizuna Asian Buffet & Sushi (12173 S Apopka Vineland Rd, Orlando, FL 32836), perto do Rosen Inn, mas isso não está confirmado. Conferir endereço, horário e preço pelo link."]
+["🍣","Kijuna","Restaurante · japonês buffet","Restaurante japonês em estilo buffet, indicado para as refeições em Orlando.","https://share.google/P5TxHDKw2lXJS4MPt","Abrir o link do restaurante","Não consegui abrir este link. O nome pode ser o Kizuna Asian Buffet & Sushi (12173 S Apopka Vineland Rd, Orlando, FL 32836), perto do Rosen Inn, mas isso não está confirmado. Conferir endereço, horário e preço pelo link."],
+["🌙","Wawa","Onde comer depois dos parques · dica do OhMyTravel","Saiu do parque tarde e não sabe onde comer em Orlando? A dica do vídeo é o Wawa, rede de lojas de conveniência com comida pronta, boa para quem vai de carro.","","","Fonte: vídeo do OhMyTravel no TikTok. Conferir a unidade mais perto do hotel e o horário antes de ir."]
 ];
 
 var CHK=[
@@ -704,7 +705,7 @@ function renderBud(){
 
 function renderDicas(){
   $("#dl").innerHTML=DICAS.map(function(t){
-    return "<div class=\"card\" style=\"padding:16px\"><div style=\"display:flex;gap:12px;align-items:center\"><div style=\"font-size:30px\">"+t[0]+"</div><div><b style=\"font:700 19px/1.15 Fraunces,serif\">"+esc(t[1])+"</b><div style=\"font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--accent2);margin-top:2px\">"+esc(t[2])+"</div></div></div><p style=\"margin:10px 0\">"+esc(t[3])+"</p><a class=\"chip\" href=\""+t[4]+"\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;text-decoration:none\">🔗 "+esc(t[5])+"</a>"+(t[6]?"<p style=\"margin:10px 0 0;font-size:12.5px;color:var(--fg2)\">"+esc(t[6])+"</p>":"")+"</div>";
+    return "<div class=\"card\" style=\"padding:16px\"><div style=\"display:flex;gap:12px;align-items:center\"><div style=\"font-size:30px\">"+t[0]+"</div><div><b style=\"font:700 19px/1.15 Fraunces,serif\">"+esc(t[1])+"</b><div style=\"font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--accent2);margin-top:2px\">"+esc(t[2])+"</div></div></div><p style=\"margin:10px 0\">"+esc(t[3])+"</p>"+(t[4]?"<a class=\"chip\" href=\""+t[4]+"\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;text-decoration:none\">🔗 "+esc(t[5])+"</a>":"")+(t[6]?"<p style=\"margin:10px 0 0;font-size:12.5px;color:var(--fg2)\">"+esc(t[6])+"</p>":"")+"</div>";
   }).join("");
 }
 renderDicas();
